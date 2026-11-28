@@ -34,6 +34,6 @@ jobs:
         run: |
           git config user.name "fx-rate-bot"
           git config user.email "fx-rate-bot@users.noreply.github.com"
-          git add SGDUSD_Tracker.xlsx docs/fx-public.json
+          git add SGDUSD_Tracker.xlsx docs/fx-public.json docs/fx-recent.json
           git diff --quiet --cached || git commit -m "Daily FX rate update $(TZ=Asia/Singapore date +'%Y-%m-%d')"
           git push
